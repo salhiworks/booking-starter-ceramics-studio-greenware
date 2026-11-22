@@ -38,7 +38,7 @@ to portray those people negatively.
 
 | Package | Licence | Notes |
 |---|---|---|
-| `@profitstudio/booking-engine` 2.0.0-beta.3 | MIT | The booking engine and the packaged dashboard |
+| `@profitstudio/booking-engine` 2.0.0-beta.4 | MIT | The booking engine and the packaged dashboard |
 | `react`, `react-dom` | MIT | |
 | `@fontsource/besley` | OFL-1.1 | Typeface (Besley — © 2020 The Besley Project Authors, indestructible type*) |
 | `@fontsource/karla` | OFL-1.1 | Typeface (Karla — © 2019 The Karla Project Authors) |

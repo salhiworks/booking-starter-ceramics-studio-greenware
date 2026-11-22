@@ -32,7 +32,7 @@ clay to the shelf. Bisque-white pages, a slip band, wet-clay charcoal and one **
 five short bars in the colours clay passes through on its way to the kiln. Besley over Karla.
 
 Booking runs on [`@profitstudio/booking-engine`](https://www.npmjs.com/package/@profitstudio/booking-engine)
-**2.0.0-beta.3** (pinned) with your own Supabase project and Resend for email.
+**2.0.0-beta.4** (pinned) with your own Supabase project and Resend for email.
 
 ## 1. Try it (no accounts needed)
 
