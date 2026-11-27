@@ -5,7 +5,7 @@ import type { Service } from '@profitstudio/booking-engine';
  * The studio's lesson list: its kinds, the two first lessons ("Start here"),
  * honest price and length terms, and each lesson's level and what it includes.
  *
- * The engine (2.0.0) has no service categories and no per-service
+ * The engine (2.0.1) has no service categories and no per-service
  * metadata, and a service's id is a database UUID this site cannot know when it
  * is built — so everything here is read from the service's own engine data:
  *
@@ -66,7 +66,7 @@ const norm = (s: string) => s.trim().replace(/\s+/g, ' ').toLowerCase();
 /**
  * The owner's own names for the two first lessons (Website → Your first lesson → "Your first wheel
  * lesson" / "Your first handbuilding lesson"), set once per render by App from the published content.
- * Empty = automatic. The engine (2.0.0) gives services no build-time-stable key — only a database
+ * Empty = automatic. The engine (2.0.1) gives services no build-time-stable key — only a database
  * id the site cannot know — so these explicit, owner-edited names are how a renamed first lesson stays one.
  */
 const chosen: Record<Technique, string> = { wheel: '', hand: '' };
